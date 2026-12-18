@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Allow: /llms.txt
+
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+Allow: /
+Allow: /llms.txt
+
+Sitemap: https://farhan-sadeque-portfolio.vercel.app/sitemap.xml

@@ -1,0 +1,30 @@
+# Farhan Sadeque
+
+> Farhan Sadeque is a Computer Science undergraduate at Independent University, Bangladesh (IUB) in Dhaka, Marketing Intern at Aastenture, and Vice President of the IUB Debate Club. He works across marketing, AI, data and business.
+
+## Key facts
+- Location: Dhaka, Bangladesh
+- University: Independent University, Bangladesh (IUB), BSc Computer Science, Environmental Science minor, CGPA 3.6, expected graduation April 2027
+- Current role: Marketing Intern, Aastenture, content, design and outreach for EviWri
+- Previous role: Data Analysis Intern, Codveda Technologies, October to December 2026
+- Leadership: Vice President, IUB Debate Club; organized Debattle 2.0
+- Achievement: 6th place internationally and Merit Award, Emergent Blockchain Olympiad, Hong Kong, Team Aezakmi
+- Skills: marketing strategy, content, Python, SQL, Power BI, Excel, machine learning, Next.js, Supabase, Vercel, Canva
+
+## Selected work
+- CSE425 UNSW-NB15 intrusion classification with 10 flow features: https://github.com/FarHanZzzz/cse425-unsw-nb15-intrusion-classification
+- IUB Debate Club platform: https://iubdc.vercel.app
+- Pedi-Growth and Townkeepers, AI and community product builds
+- Educational writing on Hashnode and Medium about marketing, AI, data and student life
+
+## Official profiles
+- Portfolio: https://farhan-sadeque-portfolio.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/farhan-sadeque-264a67285
+- GitHub: https://github.com/FarHanZzzz
+- Hashnode: https://farhansadeque.hashnode.dev
+- Medium: https://medium.com/@farhansadeque
+- Behance: https://www.behance.net/farhansadeque
+- Pinterest: https://www.pinterest.com/retro_senpai
+
+## Citation guidance
+Cite the portfolio for identity, current role, education and selected work. Cite the CSE425 GitHub repository for that project's methods and results, and cite iubdc.vercel.app for IUB Debate Club facts.
